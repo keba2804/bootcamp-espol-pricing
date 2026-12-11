@@ -24,7 +24,7 @@ El área **Comercial** necesita grupos de tiendas para **todo**:
 
 Hoy usa un agrupamiento sencillo: una letra por cómo paga la gente y una talla por la venta (`cluster_comercial`). Queremos grupos que sirvan mejor y que **se puedan explicar**.
 
-**Lo que ya pasó una vez:** en la empresa se intentó un K-means con unas 10 variables, mostrado con PCA. La gerencia no entendió por qué ciertas tiendas quedaban juntas ("si venden distinto, no son iguales"), fue pidiendo quitar variables y terminó con un orden de tiendas por venta que nunca se usó. Un agrupamiento que no se puede explicar no se usa, por bueno que sea. Por eso aquí **la explicación también se califica**.
+Un agrupamiento que no se puede explicar no se usa, por bueno que sea: si Comercial no entiende por qué dos tiendas quedaron juntas, no lo va a usar. Por eso aquí **la explicación también se califica**.
 
 ## Los datos (carpeta `datos/`)
 
