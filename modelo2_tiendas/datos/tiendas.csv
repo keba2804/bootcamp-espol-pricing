@@ -1,0 +1,241 @@
+tienda_id,metros,años_abierta,cajas,region,cluster_comercial
+T001,1200.0,26.5,7,Quito,BS
+T002,330.0,6.2,4,Provincia Sierra,BS
+T003,1060.0,13.3,9,Guayaquil,CM
+T004,1910.0,22.6,12,Provincia Costa,AL
+T005,570.0,22.9,4,Guayaquil,CM
+T006,1440.0,8.6,9,Provincia Sierra,AL
+T007,980.0,4.3,4,Guayaquil,AS
+T008,1490.0,7.5,8,Guayaquil,CL
+T009,3300.0,12.6,25,Guayaquil,CXL
+T010,820.0,15.1,4,Guayaquil,AS
+T011,680.0,4.2,7,Provincia Costa,CS
+T012,1140.0,9.6,8,Guayaquil,BM
+T013,970.0,0.6,4,Provincia Costa,BM
+T014,820.0,3.6,5,Guayaquil,BS
+T015,510.0,20.7,3,Quito,CS
+T016,1090.0,2.2,7,Guayaquil,AL
+T017,1550.0,24.1,10,Quito,CXL
+T018,1410.0,15.1,8,Quito,CXL
+T019,520.0,11.1,6,Provincia Costa,CL
+T020,1280.0,4.9,8,Guayaquil,AM
+T021,990.0,7.6,8,Provincia Costa,CL
+T022,830.0,3.9,4,Guayaquil,BM
+T023,750.0,30.0,7,Provincia Costa,CM
+T024,860.0,4.5,6,Quito,BL
+T025,1560.0,16.9,8,Provincia Costa,BL
+T026,1640.0,11.3,13,Guayaquil,CXL
+T027,1570.0,4.6,4,Provincia Costa,AM
+T028,610.0,9.1,5,Provincia Costa,CM
+T029,850.0,5.2,6,Guayaquil,BL
+T030,2530.0,3.9,11,Provincia Costa,CL
+T031,820.0,20.3,9,Provincia Costa,BS
+T032,1100.0,8.6,6,Provincia Costa,CM
+T033,750.0,6.4,6,Provincia Costa,CS
+T034,770.0,2.0,5,Guayaquil,BS
+T035,480.0,5.0,4,Quito,CS
+T036,1270.0,24.3,6,Guayaquil,BM
+T037,1270.0,2.2,8,Provincia Sierra,BL
+T038,840.0,7.5,3,Guayaquil,AS
+T039,1060.0,12.4,6,Provincia Sierra,BM
+T040,1470.0,2.0,8,Provincia Sierra,BM
+T041,590.0,5.4,6,Quito,BS
+T042,610.0,30.0,5,Provincia Sierra,CS
+T043,830.0,11.1,9,Quito,BS
+T044,590.0,1.0,4,Provincia Costa,CS
+T045,970.0,12.1,7,Guayaquil,BL
+T046,850.0,11.4,7,Provincia Costa,CL
+T047,1630.0,6.7,8,Quito,AM
+T048,1000.0,12.0,5,Guayaquil,BS
+T049,940.0,7.6,9,Guayaquil,CL
+T050,1340.0,7.1,7,Quito,AS
+T051,1440.0,5.1,11,Provincia Costa,CM
+T052,1060.0,17.6,6,Guayaquil,CL
+T053,1260.0,3.5,4,Guayaquil,BM
+T054,980.0,30.0,5,Quito,CL
+T055,1020.0,14.1,10,Provincia Sierra,CL
+T056,630.0,14.0,4,Quito,CL
+T057,500.0,17.1,4,Guayaquil,BM
+T058,850.0,10.1,5,Quito,CL
+T059,1340.0,15.3,8,Quito,AS
+T060,1020.0,19.3,6,Quito,AM
+T061,670.0,3.0,5,Guayaquil,CS
+T062,670.0,6.3,6,Provincia Sierra,AS
+T063,750.0,6.5,7,Provincia Costa,CM
+T064,1100.0,12.7,8,Quito,BL
+T065,1390.0,12.0,7,Guayaquil,CXL
+T066,1480.0,5.1,8,Guayaquil,BM
+T067,1340.0,18.5,9,Quito,AL
+T068,1190.0,14.7,10,Quito,CM
+T069,920.0,6.7,7,Quito,BM
+T070,900.0,12.0,6,Provincia Costa,CL
+T071,1220.0,9.9,8,Provincia Costa,CS
+T072,660.0,24.1,3,Provincia Costa,BS
+T073,730.0,8.6,7,Provincia Costa,BS
+T074,820.0,6.0,4,Guayaquil,BM
+T075,610.0,5.0,5,Provincia Sierra,BS
+T076,1010.0,10.9,7,Guayaquil,AM
+T077,610.0,6.3,5,Guayaquil,CM
+T078,740.0,5.4,7,Provincia Costa,CM
+T079,1110.0,6.0,10,Guayaquil,BL
+T080,850.0,27.5,6,Quito,BM
+T081,1410.0,1.6,6,Guayaquil,BM
+T082,870.0,2.3,6,Quito,AS
+T083,1660.0,7.2,9,Provincia Sierra,BM
+T084,2330.0,11.3,8,Quito,BXL
+T085,1190.0,12.9,6,Provincia Costa,BM
+T086,1060.0,7.6,9,Guayaquil,CL
+T087,3050.0,15.4,22,Guayaquil,CXL
+T088,950.0,15.3,6,Provincia Costa,BM
+T089,420.0,7.1,3,Provincia Costa,BS
+T090,760.0,8.6,7,Provincia Costa,CM
+T091,1160.0,4.6,4,Quito,BM
+T092,1460.0,24.1,9,Quito,CL
+T093,1120.0,14.3,6,Provincia Costa,BL
+T094,570.0,30.0,6,Quito,AS
+T095,3750.0,5.1,16,Quito,CXL
+T096,990.0,11.1,7,Quito,CM
+T097,1210.0,6.3,6,Provincia Sierra,CL
+T098,1500.0,10.6,10,Guayaquil,CL
+T099,1170.0,11.7,11,Provincia Costa,CL
+T100,1320.0,4.2,6,Quito,AM
+T101,1180.0,3.3,9,Quito,BL
+T102,600.0,0.6,5,Provincia Costa,CS
+T103,750.0,5.1,6,Provincia Costa,CM
+T104,760.0,6.7,5,Guayaquil,CM
+T105,980.0,8.7,5,Guayaquil,AS
+T106,900.0,8.8,5,Provincia Sierra,BS
+T107,960.0,15.4,9,Guayaquil,CM
+T108,750.0,21.4,7,Provincia Costa,CL
+T109,690.0,2.5,5,Provincia Sierra,CM
+T110,1360.0,29.8,3,Provincia Sierra,CL
+T111,1910.0,7.0,5,Guayaquil,CL
+T112,1390.0,2.1,7,Guayaquil,CM
+T113,750.0,2.5,9,Provincia Sierra,CL
+T114,790.0,17.4,6,Guayaquil,BL
+T115,1950.0,8.0,13,Guayaquil,CXL
+T116,1450.0,30.0,6,Guayaquil,CL
+T117,1560.0,12.1,11,Guayaquil,CXL
+T118,290.0,3.8,4,Guayaquil,BS
+T119,560.0,21.1,6,Provincia Sierra,BS
+T120,2010.0,8.6,14,Guayaquil,BL
+T121,1720.0,9.4,10,Quito,CL
+T122,860.0,27.5,5,Guayaquil,AS
+T123,820.0,8.3,4,Guayaquil,AM
+T124,840.0,6.4,7,Provincia Costa,CM
+T125,990.0,13.6,7,Guayaquil,CL
+T126,740.0,22.0,5,Quito,BM
+T127,1150.0,11.8,7,Quito,AL
+T128,640.0,10.6,6,Provincia Costa,BM
+T129,1110.0,11.1,7,Provincia Costa,BM
+T130,670.0,16.8,6,Provincia Costa,BS
+T131,1960.0,5.5,14,Guayaquil,BL
+T132,1860.0,30.0,12,Quito,CXL
+T133,1160.0,4.2,8,Provincia Sierra,BM
+T134,950.0,6.3,6,Provincia Sierra,BM
+T135,1030.0,10.7,6,Provincia Costa,BM
+T136,710.0,26.9,4,Provincia Sierra,CS
+T137,850.0,13.9,9,Quito,AM
+T138,590.0,19.1,5,Provincia Costa,CM
+T139,770.0,4.2,9,Provincia Sierra,BS
+T140,750.0,7.2,7,Provincia Costa,CL
+T141,400.0,14.7,5,Provincia Costa,BS
+T142,1430.0,22.9,13,Guayaquil,CL
+T143,480.0,3.9,5,Provincia Costa,CS
+T144,910.0,5.9,9,Quito,CL
+T145,2220.0,13.4,14,Guayaquil,CL
+T146,580.0,15.1,5,Provincia Sierra,BS
+T147,1580.0,27.3,9,Provincia Sierra,BL
+T148,570.0,8.4,6,Provincia Costa,CL
+T149,870.0,7.8,8,Provincia Costa,BM
+T150,820.0,11.7,10,Provincia Costa,CM
+T151,520.0,14.2,5,Guayaquil,AS
+T152,1420.0,9.4,5,Provincia Costa,BM
+T153,610.0,6.4,6,Provincia Sierra,BS
+T154,1210.0,10.8,7,Provincia Sierra,BL
+T155,960.0,20.2,8,Quito,CM
+T156,1060.0,4.2,8,Provincia Costa,BM
+T157,970.0,20.3,7,Provincia Sierra,BXL
+T158,1370.0,7.7,9,Provincia Costa,AM
+T159,600.0,7.0,2,Quito,AM
+T160,1750.0,2.5,7,Quito,AM
+T161,540.0,9.3,5,Quito,AS
+T162,460.0,4.1,3,Provincia Costa,CS
+T163,1100.0,1.7,6,Provincia Costa,BM
+T164,1380.0,24.8,7,Provincia Costa,AL
+T165,1440.0,30.0,10,Guayaquil,BXL
+T166,1130.0,1.5,7,Guayaquil,BM
+T167,560.0,7.3,5,Provincia Costa,CL
+T168,1090.0,1.2,9,Provincia Costa,BL
+T169,1220.0,6.8,6,Quito,CL
+T170,670.0,21.3,6,Provincia Costa,CM
+T171,1530.0,9.2,8,Provincia Sierra,BL
+T172,2050.0,19.1,16,Guayaquil,BXL
+T173,570.0,30.0,5,Guayaquil,CL
+T174,1470.0,26.5,8,Quito,BL
+T175,1000.0,9.5,5,Quito,CM
+T176,540.0,6.9,6,Provincia Costa,BM
+T177,450.0,12.6,5,Guayaquil,CM
+T178,960.0,17.9,6,Quito,AL
+T179,640.0,14.9,5,Guayaquil,CS
+T180,1190.0,6.3,9,Provincia Sierra,BM
+T181,2570.0,7.4,22,Provincia Sierra,BXL
+T182,2570.0,9.2,12,Provincia Costa,CM
+T183,810.0,5.6,7,Provincia Costa,CM
+T184,500.0,15.7,6,Provincia Sierra,AS
+T185,1530.0,9.8,9,Provincia Sierra,CL
+T186,1130.0,2.8,6,Quito,AM
+T187,1710.0,30.0,14,Provincia Costa,CXL
+T188,690.0,8.4,7,Provincia Costa,CL
+T189,1250.0,20.6,6,Guayaquil,CXL
+T190,630.0,1.1,7,Quito,CS
+T191,880.0,5.3,7,Provincia Costa,CL
+T192,1630.0,17.9,13,Provincia Costa,BM
+T193,1140.0,8.4,4,Provincia Costa,BL
+T194,2370.0,28.2,13,Guayaquil,CXL
+T195,1260.0,1.9,6,Provincia Costa,CM
+T196,1220.0,6.2,8,Provincia Costa,AS
+T197,1410.0,13.7,11,Quito,CL
+T198,540.0,16.6,6,Quito,BS
+T199,970.0,13.1,9,Provincia Costa,BM
+T200,370.0,11.7,5,Quito,BS
+T201,1660.0,19.1,11,Guayaquil,CL
+T202,2800.0,5.9,9,Quito,BXL
+T203,660.0,9.6,7,Guayaquil,CM
+T204,710.0,15.0,6,Guayaquil,CM
+T205,1720.0,7.1,8,Provincia Sierra,BM
+T206,720.0,6.1,6,Guayaquil,CM
+T207,710.0,5.7,5,Provincia Sierra,BS
+T208,610.0,12.5,6,Quito,CM
+T209,1530.0,13.7,11,Quito,BL
+T210,1150.0,3.5,9,Quito,BM
+T211,570.0,18.8,6,Provincia Costa,CL
+T212,770.0,10.2,5,Guayaquil,AS
+T213,460.0,5.4,5,Provincia Sierra,AS
+T214,650.0,17.1,5,Guayaquil,BS
+T215,540.0,18.3,7,Provincia Sierra,BS
+T216,1280.0,15.9,5,Provincia Costa,CM
+T217,420.0,5.9,3,Provincia Costa,BM
+T218,1470.0,2.5,10,Quito,CXL
+T219,950.0,11.6,6,Guayaquil,CM
+T220,1890.0,7.1,9,Quito,CL
+T221,1620.0,19.4,12,Guayaquil,BL
+T222,1560.0,13.7,9,Guayaquil,BXL
+T223,1710.0,26.1,14,Quito,BXL
+T224,1920.0,30.0,6,Guayaquil,CXL
+T225,900.0,8.4,9,Provincia Costa,CL
+T226,1000.0,9.4,7,Guayaquil,BM
+T227,850.0,30.0,9,Provincia Costa,CL
+T228,710.0,11.3,6,Provincia Costa,BS
+T229,470.0,16.2,4,Guayaquil,BS
+T230,1180.0,12.2,9,Guayaquil,BL
+T231,710.0,3.3,6,Provincia Costa,CL
+T232,750.0,6.1,5,Guayaquil,BM
+T233,870.0,30.0,5,Quito,CM
+T234,510.0,0.6,3,Guayaquil,BS
+T235,1040.0,8.5,4,Guayaquil,AS
+T236,460.0,7.4,5,Guayaquil,BS
+T237,1050.0,22.5,7,Guayaquil,CL
+T238,1270.0,4.8,5,Provincia Costa,BM
+T239,1550.0,19.0,12,Quito,CXL
+T240,1060.0,18.2,6,Provincia Costa,CL
